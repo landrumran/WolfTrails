@@ -1,0 +1,33 @@
+<Window x:Class="WolfTrails.App.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:views="clr-namespace:WolfTrails.App.Views"
+        Title="Wolf Trails" Height="760" Width="1100" MinWidth="850" MinHeight="620"
+        WindowStartupLocation="CenterScreen"
+        Background="#DCEAD3"
+        FontFamily="Segoe UI">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Header -->
+        <Grid Grid.Row="0" Background="#2E4A3B">
+            <StackPanel Orientation="Horizontal" Margin="20,12,12,12">
+                <views:WolfBadge Width="56" Height="56" Margin="0,0,14,0"/>
+                <TextBlock Text="Wolf Trails" FontSize="28" Foreground="White" FontWeight="Bold" VerticalAlignment="Center"/>
+                <TextBlock x:Name="SubtitleText" Text="A typing adventure" FontSize="14" Foreground="#CDE8F5" VerticalAlignment="Center" Margin="16,6,0,0"/>
+            </StackPanel>
+        </Grid>
+
+        <!-- Content -->
+        <ContentControl x:Name="MainContent" Grid.Row="1"/>
+
+        <!-- Footer status -->
+        <Border Grid.Row="2" Background="#2E4A3B" Padding="12,6">
+            <TextBlock x:Name="StatusText" Foreground="White" FontSize="13" Text="Welcome, friend. Choose a lesson to begin."/>
+        </Border>
+    </Grid>
+</Window>

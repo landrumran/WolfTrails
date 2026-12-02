@@ -1,0 +1,34 @@
+# Generated .NET and IDE files
+**/bin/
+**/obj/
+.vs/
+.idea/
+*.user
+*.suo
+TestResults/
+*.coverage*
+
+# Published application and installers (distribute through GitHub Releases)
+/Release/
+/installer/output/
+
+# Local verification artifacts, learning profiles, logs, and temporary exports
+/scratch/
+/art/
+**/Profiles/
+**/progress.json
+**/progress.backup.json
+*.log
+*.tmp
+*_dump.txt
+/WolfTrails.sln.txt
+/scripts/*.py
+
+# Never publish local credentials or environment settings
+.env
+.env.*
+*.pfx
+*.p12
+*.key
+**/appsettings.Local.json
+**/secrets.json

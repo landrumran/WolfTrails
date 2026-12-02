@@ -1,0 +1,404 @@
+{
+  "Regions": [
+    "First Pawprints",
+    "Home Clearing",
+    "Upper Forest",
+    "Lower Trails",
+    "Word Woodland",
+    "Capital Peaks",
+    "Number Ridge",
+    "Symbol Summit"
+  ],
+  "Lessons": [
+    {
+      "Id": 1,
+      "Region": "First Pawprints",
+      "Title": "Learn f and j",
+      "Instruction": "Type exactly what you see. Watch the glowing key and the suggested finger.",
+      "Text": "f j f j j f f j f j j f f j f j f j",
+      "NewKeys": [
+        "f",
+        "j"
+      ]
+    },
+    {
+      "Id": 2,
+      "Region": "First Pawprints",
+      "Title": "Learn d and k",
+      "Instruction": "Type exactly what you see. Watch the glowing key and the suggested finger.",
+      "Text": "d f k j d k f j j f d k f j d k f j",
+      "NewKeys": [
+        "d",
+        "k"
+      ]
+    },
+    {
+      "Id": 3,
+      "Region": "First Pawprints",
+      "Title": "Learn s and l",
+      "Instruction": "Type exactly what you see. Watch the glowing key and the suggested finger.",
+      "Text": "s f l j d k s l l s d f k j s l d k",
+      "NewKeys": [
+        "s",
+        "l"
+      ]
+    },
+    {
+      "Id": 4,
+      "Region": "First Pawprints",
+      "Title": "Learn a",
+      "Instruction": "Type exactly what you see. Watch the glowing key and the suggested finger.",
+      "Text": "a f s d j k l a a s d f j a s l d k",
+      "NewKeys": [
+        "a"
+      ]
+    },
+    {
+      "Id": 5,
+      "Region": "First Pawprints",
+      "Title": "Learn g and h",
+      "Instruction": "Type exactly what you see. Watch the glowing key and the suggested finger.",
+      "Text": "g f h j d k s l g h h g f j d k s l a",
+      "NewKeys": [
+        "g",
+        "h"
+      ]
+    },
+    {
+      "Id": 6,
+      "Region": "Home Clearing",
+      "Title": "Learn e and i",
+      "Instruction": "Type exactly what you see. Watch the glowing key and the suggested finger.",
+      "Text": "e f j i d k s l e i i e f j d k s l",
+      "NewKeys": [
+        "e",
+        "i"
+      ]
+    },
+    {
+      "Id": 7,
+      "Region": "Home Clearing",
+      "Title": "Learn r and u",
+      "Instruction": "Type exactly what you see. Watch the glowing key and the suggested finger.",
+      "Text": "r f e u i d k s l r u e i d k s l f",
+      "NewKeys": [
+        "r",
+        "u"
+      ]
+    },
+    {
+      "Id": 8,
+      "Region": "Home Clearing",
+      "Title": "Learn t and y",
+      "Instruction": "Type exactly what you see. Watch the glowing key and the suggested finger.",
+      "Text": "t f e y u i d k s l t y e u i d k s",
+      "NewKeys": [
+        "t",
+        "y"
+      ]
+    },
+    {
+      "Id": 9,
+      "Region": "Home Clearing",
+      "Title": "Learn q and w and o and p",
+      "Instruction": "Type exactly what you see. Watch the glowing key and the suggested finger.",
+      "Text": "q w e r t y u i o p a s d f g h j k l",
+      "NewKeys": [
+        "q",
+        "w",
+        "o",
+        "p"
+      ]
+    },
+    {
+      "Id": 10,
+      "Region": "Home Clearing",
+      "Title": "Learn c and ,",
+      "Instruction": "Type exactly what you see. Watch the glowing key and the suggested finger.",
+      "Text": "c f s a d k , l c f s a d k , l c f s",
+      "NewKeys": [
+        "c",
+        ","
+      ]
+    },
+    {
+      "Id": 11,
+      "Region": "Upper Forest",
+      "Title": "Learn v and m",
+      "Instruction": "Type exactly what you see. Watch the glowing key and the suggested finger.",
+      "Text": "v m c f s a d g h j , v m c f s a d",
+      "NewKeys": [
+        "v",
+        "m"
+      ]
+    },
+    {
+      "Id": 12,
+      "Region": "Upper Forest",
+      "Title": "Learn b and n",
+      "Instruction": "Type exactly what you see. Watch the glowing key and the suggested finger.",
+      "Text": "b n v m , c f a s d b n v m , c f a",
+      "NewKeys": [
+        "b",
+        "n"
+      ]
+    },
+    {
+      "Id": 13,
+      "Region": "Upper Forest",
+      "Title": "Learn z and x and . and /",
+      "Instruction": "Type exactly what you see. Watch the glowing key and the suggested finger.",
+      "Text": "z x . / b n v m c a , z x . b n v m",
+      "NewKeys": [
+        "z",
+        "x",
+        ".",
+        "/"
+      ]
+    },
+    {
+      "Id": 14,
+      "Region": "Upper Forest",
+      "Title": "Learn  ",
+      "Instruction": "Type exactly what you see. Watch the glowing key and the suggested finger.",
+      "Text": "the wolf sees a red fox by the pond",
+      "NewKeys": [
+        "space"
+      ]
+    },
+    {
+      "Id": 15,
+      "Region": "Upper Forest",
+      "Title": "Learn F and J and W and L and H and T",
+      "Instruction": "Type exactly what you see. Watch the glowing key and the suggested finger.",
+      "Text": "Wolf Trails wind through the winter woods.",
+      "NewKeys": [
+        "F",
+        "J",
+        "W",
+        "L",
+        "H",
+        "T"
+      ]
+    },
+    {
+      "Id": 16,
+      "Region": "Lower Trails",
+      "Title": "Learn 1 and 2 and 3 and 4 and 5 and 6 and 7 and 8 and 9 and 0",
+      "Instruction": "Type exactly what you see. Watch the glowing key and the suggested finger.",
+      "Text": "1 2 3 4 5 6 7 8 9 0 5 4 3 2 1 0 9 8 7 6",
+      "NewKeys": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "0"
+      ]
+    },
+    {
+      "Id": 17,
+      "Region": "Lower Trails",
+      "Title": "Learn ; and \u0027 and \u0022 and [ and ] and - and =",
+      "Instruction": "Type exactly what you see. Watch the glowing key and the suggested finger.",
+      "Text": "wolf ; fox , hare owl berry [ log ] path = den",
+      "NewKeys": [
+        ";",
+        "\u0027",
+        "\u0022",
+        "[",
+        "]",
+        "-",
+        "="
+      ]
+    },
+    {
+      "Id": 18,
+      "Region": "Lower Trails",
+      "Title": "Practice 19",
+      "Instruction": "Type exactly what you see. Watch the glowing key and the suggested finger.",
+      "Text": "the quick brown fox jumps over the lazy dog.",
+      "NewKeys": []
+    },
+    {
+      "Id": 19,
+      "Region": "Lower Trails",
+      "Title": "Practice 20",
+      "Instruction": "Type exactly what you see. Watch the glowing key and the suggested finger.",
+      "Text": "Five foxes fed by the old log. Ten owls saw it.",
+      "NewKeys": []
+    },
+    {
+      "Id": 20,
+      "Region": "Lower Trails",
+      "Title": "Practice 21",
+      "Instruction": "Type exactly what you see. Watch the glowing key and the suggested finger.",
+      "Text": "Hazel the hare waved. Tilly the owl told a tale.",
+      "NewKeys": []
+    },
+    {
+      "Id": 21,
+      "Region": "Word Woodland",
+      "Title": "Woodland Words 22",
+      "Instruction": "Type exactly what you see. Watch the glowing key and the suggested finger.",
+      "Text": "wolf forest trail forest wolf trail forest",
+      "NewKeys": []
+    },
+    {
+      "Id": 22,
+      "Region": "Word Woodland",
+      "Title": "Woodland Words 23",
+      "Instruction": "Type exactly what you see. Watch the glowing key and the suggested finger.",
+      "Text": "wolf forest trail forest wolf trail forest",
+      "NewKeys": []
+    },
+    {
+      "Id": 23,
+      "Region": "Word Woodland",
+      "Title": "Woodland Words 24",
+      "Instruction": "Type exactly what you see. Watch the glowing key and the suggested finger.",
+      "Text": "wolf forest trail forest wolf trail forest",
+      "NewKeys": []
+    },
+    {
+      "Id": 24,
+      "Region": "Word Woodland",
+      "Title": "Woodland Words 25",
+      "Instruction": "Type exactly what you see. Watch the glowing key and the suggested finger.",
+      "Text": "wolf forest trail forest wolf trail forest",
+      "NewKeys": []
+    },
+    {
+      "Id": 25,
+      "Region": "Word Woodland",
+      "Title": "Woodland Words 26",
+      "Instruction": "Type exactly what you see. Watch the glowing key and the suggested finger.",
+      "Text": "wolf forest trail forest wolf trail forest",
+      "NewKeys": []
+    },
+    {
+      "Id": 26,
+      "Region": "Capital Peaks",
+      "Title": "Capital Peaks 27",
+      "Instruction": "Type exactly what you see. Watch the glowing key and the suggested finger.",
+      "Text": "wolf forest trail forest wolf trail forest",
+      "NewKeys": []
+    },
+    {
+      "Id": 27,
+      "Region": "Capital Peaks",
+      "Title": "Capital Peaks 28",
+      "Instruction": "Type exactly what you see. Watch the glowing key and the suggested finger.",
+      "Text": "wolf forest trail forest wolf trail forest",
+      "NewKeys": []
+    },
+    {
+      "Id": 28,
+      "Region": "Capital Peaks",
+      "Title": "Capital Peaks 29",
+      "Instruction": "Type exactly what you see. Watch the glowing key and the suggested finger.",
+      "Text": "wolf forest trail forest wolf trail forest",
+      "NewKeys": []
+    },
+    {
+      "Id": 29,
+      "Region": "Capital Peaks",
+      "Title": "Capital Peaks 30",
+      "Instruction": "Type exactly what you see. Watch the glowing key and the suggested finger.",
+      "Text": "wolf forest trail forest wolf trail forest",
+      "NewKeys": []
+    },
+    {
+      "Id": 30,
+      "Region": "Capital Peaks",
+      "Title": "Capital Peaks 31",
+      "Instruction": "Type exactly what you see. Watch the glowing key and the suggested finger.",
+      "Text": "wolf forest trail forest wolf trail forest",
+      "NewKeys": []
+    },
+    {
+      "Id": 31,
+      "Region": "Number Ridge",
+      "Title": "Number Ridge 32",
+      "Instruction": "Type exactly what you see. Watch the glowing key and the suggested finger.",
+      "Text": "wolf forest trail forest wolf trail forest",
+      "NewKeys": []
+    },
+    {
+      "Id": 32,
+      "Region": "Number Ridge",
+      "Title": "Number Ridge 33",
+      "Instruction": "Type exactly what you see. Watch the glowing key and the suggested finger.",
+      "Text": "wolf forest trail forest wolf trail forest",
+      "NewKeys": []
+    },
+    {
+      "Id": 33,
+      "Region": "Number Ridge",
+      "Title": "Number Ridge 34",
+      "Instruction": "Type exactly what you see. Watch the glowing key and the suggested finger.",
+      "Text": "wolf forest trail forest wolf trail forest",
+      "NewKeys": []
+    },
+    {
+      "Id": 34,
+      "Region": "Number Ridge",
+      "Title": "Number Ridge 35",
+      "Instruction": "Type exactly what you see. Watch the glowing key and the suggested finger.",
+      "Text": "wolf forest trail forest wolf trail forest",
+      "NewKeys": []
+    },
+    {
+      "Id": 35,
+      "Region": "Number Ridge",
+      "Title": "Number Ridge 36",
+      "Instruction": "Type exactly what you see. Watch the glowing key and the suggested finger.",
+      "Text": "wolf forest trail forest wolf trail forest",
+      "NewKeys": []
+    },
+    {
+      "Id": 36,
+      "Region": "Symbol Summit",
+      "Title": "Symbol Summit 37",
+      "Instruction": "Type exactly what you see. Watch the glowing key and the suggested finger.",
+      "Text": "wolf forest trail forest wolf trail forest",
+      "NewKeys": []
+    },
+    {
+      "Id": 37,
+      "Region": "Symbol Summit",
+      "Title": "Symbol Summit 38",
+      "Instruction": "Type exactly what you see. Watch the glowing key and the suggested finger.",
+      "Text": "wolf forest trail forest wolf trail forest",
+      "NewKeys": []
+    },
+    {
+      "Id": 38,
+      "Region": "Symbol Summit",
+      "Title": "Symbol Summit 39",
+      "Instruction": "Type exactly what you see. Watch the glowing key and the suggested finger.",
+      "Text": "wolf forest trail forest wolf trail forest",
+      "NewKeys": []
+    },
+    {
+      "Id": 39,
+      "Region": "Symbol Summit",
+      "Title": "Symbol Summit 40",
+      "Instruction": "Type exactly what you see. Watch the glowing key and the suggested finger.",
+      "Text": "wolf forest trail forest wolf trail forest",
+      "NewKeys": []
+    },
+    {
+      "Id": 40,
+      "Region": "Symbol Summit",
+      "Title": "Symbol Summit 41",
+      "Instruction": "Type exactly what you see. Watch the glowing key and the suggested finger.",
+      "Text": "wolf forest trail forest wolf trail forest",
+      "NewKeys": []
+    }
+  ]
+}
